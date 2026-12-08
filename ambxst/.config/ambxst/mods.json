@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "id": "drpezzer.roadie",
+      "enabled": true,
+      "order": 0,
+      "source": "https://github.com/drpezzer/ambxst-mods/tree/main/packages/roadie",
+      "sourceType": "git-subdir",
+      "revision": "36689153801b149408509de94a56acf2dbbe9187",
+      "installedAt": "2026-11-27T01:26:39Z"
+    },
+    {
+      "id": "drpezzer.ambxst-skwd-wall",
+      "enabled": true,
+      "order": 1,
+      "source": "https://github.com/drpezzer/ambxst-mods/tree/main/packages/ambxst-skwd-wall",
+      "sourceType": "git-subdir",
+      "revision": "36689153801b149408509de94a56acf2dbbe9187",
+      "installedAt": "2026-11-27T01:30:02Z"
+    }
+  ],
+  "activeGeneration": "20261127T014257Z-79709375",
+  "previousGeneration": "20261127T012650Z-76d40dcb"
+}

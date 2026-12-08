@@ -5,7 +5,11 @@ alias yayf="yay -Slq | fzf --multi --preview 'yay -Sii {1}' --preview-window=dow
 
 sudo() {
     if ! command sudo -n true 2>/dev/null; then
-        notify-send -u critical "Password Required"
+        if { [ -n "$WAYLAND_DISPLAY" ] || [ -n "$DISPLAY" ]; } &&
+            [ -n "$DBUS_SESSION_BUS_ADDRESS" ] &&
+            command -v notify-send >/dev/null 2>&1; then
+            (notify-send -u critical "Password Required" "sudo: $*" 2>/dev/null || true) &
+        fi
     fi
 
     command sudo "$@"
