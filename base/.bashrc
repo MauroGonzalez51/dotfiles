@@ -31,6 +31,7 @@ if command -v fastfetch >/dev/null 2>&1 &&
     fastfetch --config ~/.config/fastfetch/config.jsonc
 fi
 
+source ~/.bash/apps/direnv.manual.sh
 source ~/.bash/apps/zoxide.manual.sh
 
 [[ ${BLE_VERSION-} ]] && ble-attach
