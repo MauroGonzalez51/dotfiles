@@ -1,1 +1,4 @@
-require("full-border"):setup{type = ui.Border.ROUNDED}
+require("full-border"):setup {
+	-- Available values: "plain", "rounded"
+	set = "rounded",
+}
