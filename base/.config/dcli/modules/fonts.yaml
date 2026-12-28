@@ -1,0 +1,13 @@
+description: Fonts
+packages:
+    - noto-fonts
+    - noto-fonts-cjk
+    - noto-fonts-emoji
+    - ttf-dejavu
+    - ttf-jetbrains-mono
+    - ttf-jetbrains-mono-nerd
+    - ttf-league-gothic
+    - ttf-nerd-fonts-symbols
+    - ttf-phosphor-icons
+    - ttf-roboto
+    - ttf-roboto-mono

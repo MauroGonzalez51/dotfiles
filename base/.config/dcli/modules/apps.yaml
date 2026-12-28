@@ -1,0 +1,16 @@
+description: Desktop apps and browsers
+packages:
+    - appgate-sdp
+    - chromium
+    - czkawka-cli
+    - deskflow
+    - discord
+    - firefox
+    - google-chrome
+    - kdeconnect
+    - libreoffice-fresh
+    - microsoft-edge-stable-bin
+    - pika-backup
+    - slack-desktop
+    - zapzap
+    - zen-browser-bin

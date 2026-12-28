@@ -1,0 +1,64 @@
+# Base packages installed on all systems
+# These packages are included regardless of host or modules
+
+description: Base system packages
+
+packages:
+    - base
+    - base-devel
+
+    - fzf
+    - timeshift
+    - yay
+
+    # Kernels
+    - linux
+    - linux-lts
+    - linux-headers
+    - linux-firmware
+    - amd-ucode
+    - mkinitcpio
+    - kernel-modules-hook
+
+    # System
+    - sudo
+    - efibootmgr
+    - zram-generator
+
+    # Network
+    - networkmanager
+    - wpa_supplicant
+    - inetutils
+    - ethtool
+
+    # CLI essentials
+    - git
+    - curl
+    - wget
+    - rsync
+    - zip
+    - less
+    - man-db
+    - man-pages
+    - nano
+    - vim
+    - neovim
+    - htop
+    - tree
+    - ripgrep
+    - bat
+    - eza
+    - zoxide
+    - fastfetch
+    - usbutils
+    - stow
+    - reflector
+    - downgrade
+
+    # Audio
+    - pipewire
+    - pipewire-alsa
+    - pipewire-audio
+    - pipewire-jack
+    - pipewire-pulse
+    - wireplumber

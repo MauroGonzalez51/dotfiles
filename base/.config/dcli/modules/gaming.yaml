@@ -1,0 +1,4 @@
+description: Gaming
+packages:
+    - minecraft-launcher
+    - protonplus

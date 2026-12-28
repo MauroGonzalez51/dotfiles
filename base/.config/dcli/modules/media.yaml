@@ -1,0 +1,9 @@
+description: Media and streaming
+packages:
+    - cava
+    - droidcam-obs-plugin
+    - easyeffects
+    - obs-studio
+    - spotatui-git
+    - spotifast
+    - v4l2loopback-dkms
