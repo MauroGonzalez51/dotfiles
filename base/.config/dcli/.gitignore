@@ -1,2 +1,5 @@
 # System packages merged from host (auto-generated, host-specific)
 system-packages-*.yaml
+
+# Machine-local pointer to the active host
+config.yaml
