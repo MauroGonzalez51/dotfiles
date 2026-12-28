@@ -46,6 +46,16 @@ system_backups:
     snapper_config: root # Snapper config name (if using snapper)
     max_backups: 5 # Keep last N backups (0 = unlimited)
 
+# Systemd services (system scope)
+services:
+  scope: system
+  enabled:
+    - NetworkManager
+    - appgatedriver
+    - bluetooth
+    - keyd
+    - tailscaled
+
 # Settings
 flatpak_scope: user
 auto_prune: false
